@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Savita Khairnar | Professional Quizer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+🚀 Savita Professional Quizer  
+<div class="job">💼 Frontend Developer</div>
+</header>
+
+
+<div class="section" id="loginSection">
+<div class="card">
+<h2>Login</h2>
+<input type="text" id="username" placeholder="Enter your name">
+<button onclick="login()">Login</button>
+</div>
+</div>
+
+
+<div id="mainContent" class="hidden">
+
+
+<div class="section">
+<div class="card">
+<div class="profile">
+<img src="images/savita.png">
+<h2>Savita</h2>
+</div>
+
+<h3 id="question"></h3>
+<div id="answers"></div>
+
+<div class="controls">
+<button onclick="previous()">⬅ Previous</button>
+<button onclick="next()">Next ➡</button>
+</div>
+
+<div id="score">Score: </div>
+</div>
+</div>
+
+<div class="section">
+<div class="card">
+<h2>🏆 Leaderboard</h2>
+<div id="leaderboard"></div>
+</div>
+</div>
+
+
+<div class="section">
+<div class="card">
+<h2>💼 Portfolio</h2>
+<p>Frontend Developer skilled in HTML, CSS, JavaScript.</p>
+<button onclick="downloadResume()">📄 Download Resume</button>
+</div>
+</div>
+
+>
+<div class="section">
+<div class="card">
+<h2>📩 Contact Me</h2>
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea placeholder="Your Message"></textarea>
+<button onclick="alert('Message Sent Successfully!')">Send Message</button>
+</div>
+</div>
+
+</div>
+
+<footer>
+@27/2/2026 SavitaKhairnar 
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
